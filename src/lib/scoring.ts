@@ -27,13 +27,15 @@ export interface ResultadoProva {
   totalQuestoes: number
   acertos: number
   pontos: number
-  minimoParaAprovar: number
+  pontuacaoMaxima: number
+  minimoPontos: number
   blocosZerados: Bloco[]
   aprovado: boolean
 }
 
 /**
- * Edital 9.5: aprovado quem acerta pelo menos 50% das questões e não zera nenhuma área.
+ * Edital 9.5 (1ª Retificação, 09/11/2026): aprovado quem obtém pelo menos 50% dos pontos
+ * (12,5 de 25 na prova completa) e não zera nenhuma área.
  * Edital 9.2.2: questão em branco (ou com mais de uma marcação) vale zero.
  */
 export function pontuar(respostas: RespostaProva[]): ResultadoProva {
@@ -54,8 +56,12 @@ export function pontuar(respostas: RespostaProva[]): ResultadoProva {
 
   const totalQuestoes = respostas.length
   const acertos = BLOCOS.reduce((s, b) => s + porBloco[b].acertos, 0)
-  const pontos = BLOCOS.reduce((s, b) => s + centesimos[b], 0) / 100
-  const minimoParaAprovar = Math.ceil(totalQuestoes / 2)
+  const obtidos = BLOCOS.reduce((s, b) => s + centesimos[b], 0)
+  const possiveis = respostas.reduce((s, r) => s + VALOR_CENTESIMOS[r.bloco], 0)
+  const pontos = obtidos / 100
+  // Em simulado parcial, o mínimo acompanha o total de pontos em disputa.
+  const pontuacaoMaxima = possiveis / 100
+  const minimoPontos = possiveis / 200
   const blocosZerados = BLOCOS.filter((b) => porBloco[b].total > 0 && porBloco[b].acertos === 0)
 
   return {
@@ -63,9 +69,10 @@ export function pontuar(respostas: RespostaProva[]): ResultadoProva {
     totalQuestoes,
     acertos,
     pontos,
-    minimoParaAprovar,
+    pontuacaoMaxima,
+    minimoPontos,
     blocosZerados,
-    aprovado: totalQuestoes > 0 && acertos >= minimoParaAprovar && blocosZerados.length === 0,
+    aprovado: totalQuestoes > 0 && obtidos * 2 >= possiveis && blocosZerados.length === 0,
   }
 }
 

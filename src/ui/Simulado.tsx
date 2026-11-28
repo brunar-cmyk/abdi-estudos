@@ -63,7 +63,7 @@ export function Simulado() {
   return (
     <section>
       <h2>Simulado</h2>
-      <p>60 questões na proporção da prova, 3h30 de cronômetro, nota real (0,3 e 0,65) e aviso se algum bloco zerar.</p>
+      <p>60 questões na proporção da prova, 3h30 de cronômetro, nota real (0,3 e 0,65, mínimo de 12,5 em 25 pontos) e aviso se algum bloco zerar.</p>
       {montagem.faltas.length > 0 && (
         <div className="aviso">
           <strong>O banco de questões ainda está incompleto.</strong> Este simulado terá {montagem.ids.length} questões em vez de 60.
@@ -163,12 +163,13 @@ function Resultado({ sim, res, onVoltar }: { sim: SimuladoEmAndamento; res: Resu
         {res.aprovado ? 'Aprovada neste simulado.' : 'Reprovada neste simulado.'}
       </p>
       <p>
-        {res.acertos} acertos de {res.totalQuestoes} (mínimo {res.minimoParaAprovar}). Nota: {res.pontos.toFixed(2).replace('.', ',')}
-        {res.totalQuestoes === 60 ? ' de 25 pontos.' : ' pontos. Simulado parcial, então a nota máxima é menor que 25.'}
+        Nota: {res.pontos.toFixed(2).replace('.', ',')} de {res.pontuacaoMaxima.toFixed(2).replace('.', ',')} pontos (mínimo{' '}
+        {res.minimoPontos.toLocaleString('pt-BR', { maximumFractionDigits: 3 })}). {res.acertos} acertos de {res.totalQuestoes}.
+        {res.totalQuestoes === 60 ? '' : ' Simulado parcial, então a nota máxima é menor que 25.'}
       </p>
       {res.blocosZerados.length > 0 && (
         <div className="aviso">
-          <strong>Atenção:</strong> você zerou {res.blocosZerados.join(' e ')}. Pelo edital (item 9.5, b), zerar uma área elimina o candidato mesmo com acertos suficientes.
+          <strong>Atenção:</strong> você zerou {res.blocosZerados.join(' e ')}. Pelo edital (item 9.5, b), zerar uma área elimina o candidato mesmo com pontos suficientes.
         </div>
       )}
       <table className="tabela">

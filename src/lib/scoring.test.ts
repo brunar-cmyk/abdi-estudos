@@ -29,15 +29,36 @@ describe('pontuar', () => {
     expect(r.pontos).toBe(5.45)
   })
 
-  it('exige no mínimo 30 acertos de 60', () => {
-    const com29 = pontuar([...gerar('Gerais', 20, 10), ...gerar('Institucionais', 20, 10), ...gerar('Específicos', 20, 9)])
-    const com30 = pontuar([...gerar('Gerais', 20, 10), ...gerar('Institucionais', 20, 10), ...gerar('Específicos', 20, 10)])
-    expect(com29.minimoParaAprovar).toBe(30)
-    expect(com29.aprovado).toBe(false)
-    expect(com30.aprovado).toBe(true)
+  it('exige no mínimo 12,5 dos 25 pontos (edital 9.5)', () => {
+    // 20 x 0,3 + 10 x 0,65 = 12,5
+    const exato = pontuar([...gerar('Gerais', 20, 10), ...gerar('Institucionais', 20, 10), ...gerar('Específicos', 20, 10)])
+    expect(exato.minimoPontos).toBe(12.5)
+    expect(exato.pontos).toBe(12.5)
+    expect(exato.aprovado).toBe(true)
   })
 
-  it('reprova quando zera um bloco, mesmo com mais de 30 acertos', () => {
+  it('aprova com menos de 30 acertos quando os pontos bastam', () => {
+    const r = pontuar([...gerar('Gerais', 20, 4), ...gerar('Institucionais', 20, 4), ...gerar('Específicos', 20, 16)])
+    expect(r.acertos).toBe(24)
+    expect(r.pontos).toBe(12.8)
+    expect(r.aprovado).toBe(true)
+  })
+
+  it('reprova com 30 acertos quando os pontos não bastam', () => {
+    const r = pontuar([...gerar('Gerais', 20, 14), ...gerar('Institucionais', 20, 14), ...gerar('Específicos', 20, 2)])
+    expect(r.acertos).toBe(30)
+    expect(r.pontos).toBe(9.7)
+    expect(r.aprovado).toBe(false)
+  })
+
+  it('em simulado parcial o mínimo é metade dos pontos em disputa', () => {
+    const r = pontuar([...gerar('Gerais', 2, 2), ...gerar('Específicos', 2, 1)])
+    expect(r.pontuacaoMaxima).toBe(1.9)
+    expect(r.minimoPontos).toBe(0.95)
+    expect(r.aprovado).toBe(true)
+  })
+
+  it('reprova quando zera um bloco, mesmo com pontos suficientes', () => {
     const r = pontuar([...gerar('Gerais', 20, 0), ...gerar('Institucionais', 20, 20), ...gerar('Específicos', 20, 20)])
     expect(r.acertos).toBe(40)
     expect(r.blocosZerados).toEqual(['Gerais'])

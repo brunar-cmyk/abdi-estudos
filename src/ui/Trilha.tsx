@@ -1,6 +1,7 @@
 import { PROVA_ISO, semanaDe, semanas, unidadePorId, eventos } from '../lib/content'
 import { diffDias, formatarData } from '../lib/dates'
 import { useProgresso } from '../state'
+import { RegrasEdital } from './RegrasEdital'
 
 function textoPrazo(hoje: string, alvo: string): string {
   const d = diffDias(hoje, alvo)
@@ -78,6 +79,8 @@ export function Trilha({ onAbrirLicao, onIrPara }: { onAbrirLicao: (id: string) 
           </ul>
         </div>
       )}
+
+      <RegrasEdital />
 
       <h2>Trilha</h2>
       {semanas.map((s) => {

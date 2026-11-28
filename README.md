@@ -86,7 +86,7 @@ O `validate` confere: 5 alternativas por questão, exatamente 1 correta, explica
 
 ## Como funciona
 
-- **Pontuação do simulado:** 0,3 por questão em Gerais e Institucionais, 0,65 em Específicos, 25 pontos no total. Aprovação com pelo menos 50% de acertos e sem zerar nenhum bloco (edital, item 9.5). Questão em branco vale zero.
+- **Pontuação do simulado:** 0,3 por questão em Gerais e Institucionais, 0,65 em Específicos, 25 pontos no total. Aprovação com pelo menos 50% dos pontos (12,5 de 25) e sem zerar nenhum bloco (edital, item 9.5, com a 1ª retificação). Questão em branco vale zero.
 - **Revisão espaçada:** algoritmo SM-2. Questão errada vai ao caderno e volta no dia seguinte. Ela sai do caderno depois de 2 acertos seguidos na revisão.
 - **XP e sequência:** lição nova rende 10 XP mais 5 por acerto. Um dia conta para a sequência quando o XP do dia atinge a meta (30 por padrão, configurável). O escudo cobre automaticamente um dia perdido por semana (de segunda a domingo).
 - **Armazenamento:** IndexedDB, com localStorage como alternativa e aviso na tela se nada puder ser salvo.
