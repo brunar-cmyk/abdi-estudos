@@ -129,6 +129,19 @@
         "u-esp-treino-fgv"
       ],
       "gerais": []
+    },
+    {
+      "n": 10,
+      "inicio": "2026-12-21",
+      "fim": "2026-12-27",
+      "modo": "revisao",
+      "titulo": "Reforço pós-prova: licitações, contratos e convênios; raciocínio lógico",
+      "unidades": [
+        "u-inst-licitacoes-reforco"
+      ],
+      "gerais": [
+        "u-rl-reforco"
+      ]
     }
   ]
 }

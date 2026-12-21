@@ -1,0 +1,354 @@
+{
+  "id": "u-rl-reforco",
+  "titulo": "Reforço: raciocínio lógico (pós-prova)",
+  "bloco": "Gerais",
+  "categoria": "rl",
+  "topicos": [
+    "rl-01",
+    "rl-02",
+    "rl-03",
+    "rl-04",
+    "rl-05"
+  ],
+  "licoes": [
+    {
+      "id": "rr-l1",
+      "titulo": "Negações, condicionais e argumentos",
+      "minutos": 9,
+      "resumo": [
+        "Negação de 'todo A é B': 'algum A não é B'. Negação de 'nenhum A é B': 'algum A é B'. Negação de 'algum A é B': 'nenhum A é B'.",
+        "Atenção ao 'pelo menos um': 'todos concluíram pelo menos um curso' tem como negação 'algum não concluiu nenhum curso'.",
+        "Condicional 'se p então q' só é falsa com p verdadeira e q falsa. Equivale à contrapositiva 'se não q então não p'. Não equivale à recíproca nem à inversa.",
+        "Negação do condicional: 'p e não q'.",
+        "Teste de regra 'se p então q' (problema das cartas): vire apenas a carta com p verdadeiro e a carta com q falso. As outras não podem violar a regra.",
+        "Silogismos: 'todo A é B', 'nenhum B é C', 'alguns D são C' permitem concluir 'algum D não é A'. Teste cada conclusão por diagramas, aceitando só a que vale em todos os casos."
+      ],
+      "flashcards": [
+        {
+          "frente": "Negação de 'todos'",
+          "verso": "Algum não. Negação de 'nenhum': algum sim."
+        },
+        {
+          "frente": "Negação de se p então q",
+          "verso": "p e não q."
+        },
+        {
+          "frente": "Contrapositiva",
+          "verso": "Se p então q equivale a se não q então não p."
+        }
+      ],
+      "questoes": [
+        {
+          "id": "rr-l1-q1",
+          "enunciado": "Considere a afirmação: 'Todos os candidatos da lista foram aprovados em pelo menos uma etapa.' Uma negação lógica dela é:",
+          "alternativas": [
+            "Existe candidato da lista que não foi aprovado em nenhuma etapa.",
+            "Nem todos os candidatos da lista foram aprovados em todas as etapas.",
+            "Todos os candidatos da lista foram reprovados em todas as etapas.",
+            "Existe candidato da lista aprovado em todas as etapas.",
+            "Nenhum candidato da lista foi aprovado em alguma etapa."
+          ],
+          "correta": 0,
+          "explicacao": "Negar 'todos ... pelo menos uma' dá 'algum ... nenhuma'. As demais opções não são a negação exata.",
+          "fonte": "Lógica de primeira ordem: negação de quantificadores"
+        },
+        {
+          "id": "rr-l1-q2",
+          "enunciado": "A negação de 'Nenhum processo da pauta foi arquivado' é:",
+          "alternativas": [
+            "Algum processo da pauta não foi arquivado.",
+            "Todos os processos da pauta deixaram de ser arquivados.",
+            "Nenhum processo da pauta deixou de ser arquivado.",
+            "Todos os processos da pauta foram arquivados.",
+            "Algum processo da pauta foi arquivado."
+          ],
+          "correta": 4,
+          "explicacao": "A negação de 'nenhum' é 'algum'. Dizer 'todos foram arquivados' é mais forte que o necessário.",
+          "fonte": "Lógica de primeira ordem: negação de quantificadores"
+        },
+        {
+          "id": "rr-l1-q3",
+          "enunciado": "Uma regra diz: 'Toda proposta aprovada tem parecer jurídico.' Quatro pastas foram colocadas sobre a mesa. Em uma face aparece se a proposta foi aprovada e na outra se tem parecer. Estão visíveis: pasta 1, aprovada. Pasta 2, não aprovada. Pasta 3, com parecer. Pasta 4, sem parecer. Para verificar se a regra foi cumprida, é necessário virar",
+          "alternativas": [
+            "as pastas 2 e 4, apenas.",
+            "as pastas 1 e 4, apenas.",
+            "a pasta 1, apenas.",
+            "as pastas 1 e 3, apenas.",
+            "as pastas 2 e 3, apenas."
+          ],
+          "correta": 1,
+          "explicacao": "A regra 'aprovada então com parecer' só é violada por proposta aprovada sem parecer. Basta virar a aprovada, para ver se tem parecer, e a sem parecer, para ver se foi aprovada.",
+          "fonte": "Raciocínio lógico: teste de condicional"
+        },
+        {
+          "id": "rr-l1-q4",
+          "enunciado": "Sabe-se que: I. Todo relatório auditado foi enviado ao conselho. II. Nenhum relatório enviado ao conselho está pendente. III. Alguns relatórios de marketing estão pendentes. É correto concluir que",
+          "alternativas": [
+            "todo relatório pendente é de marketing.",
+            "todo relatório não auditado está pendente.",
+            "algum relatório de marketing foi enviado ao conselho.",
+            "algum relatório de marketing não foi auditado.",
+            "nenhum relatório de marketing foi auditado."
+          ],
+          "correta": 3,
+          "explicacao": "Os pendentes de marketing não foram enviados ao conselho, logo não são auditados. As outras conclusões podem ser falsas em algum caso possível.",
+          "fonte": "Silogismos categóricos"
+        },
+        {
+          "id": "rr-l1-q5",
+          "enunciado": "Considere: 'Se a reunião for presencial, então a ata será assinada.' Uma proposição equivalente a ela é:",
+          "alternativas": [
+            "Se a reunião não foi presencial, então a ata não foi assinada.",
+            "A reunião foi presencial e a ata foi assinada.",
+            "Se a ata não foi assinada, então a reunião não foi presencial.",
+            "Se a ata foi assinada, então a reunião foi presencial.",
+            "A reunião não foi presencial e a ata foi assinada."
+          ],
+          "correta": 2,
+          "explicacao": "A contrapositiva de 'p então q' é 'não q então não p'. A recíproca e a inversa não são equivalentes.",
+          "fonte": "Equivalências lógicas"
+        },
+        {
+          "id": "rr-l1-q6",
+          "enunciado": "A negação de 'Se o edital é publicado, então há inscrições abertas' é:",
+          "alternativas": [
+            "O edital é publicado e não há inscrições abertas.",
+            "Se há inscrições abertas, então o edital é publicado.",
+            "O edital não é publicado ou não há inscrições abertas.",
+            "O edital não é publicado e há inscrições abertas.",
+            "Se o edital não é publicado, então não há inscrições abertas."
+          ],
+          "correta": 0,
+          "explicacao": "O condicional só é falso com p verdadeira e q falsa, por isso sua negação é 'p e não q'.",
+          "fonte": "Negação de proposições compostas"
+        }
+      ]
+    },
+    {
+      "id": "rr-l2",
+      "titulo": "Tabelas-verdade e equivalências",
+      "minutos": 8,
+      "resumo": [
+        "'p ou q' (inclusivo) é falso só quando p e q são falsos. 'p e q' é verdadeiro só quando ambos são verdadeiros.",
+        "Condicional 'p então q': falso só com p verdadeiro e q falso. Bicondicional: verdadeiro quando p e q têm o mesmo valor.",
+        "Com n proposições simples, a tabela tem 2 elevado a n linhas: 4 com duas proposições e 8 com três.",
+        "Tautologia é sempre verdadeira (ex.: 'p ou não p'). Contradição é sempre falsa (ex.: 'p e não p').",
+        "De Morgan: não (p ou q) equivale a (não p) e (não q). Não (p e q) equivale a (não p) ou (não q).",
+        "Em tabelas, preencha coluna a coluna (p, q, não q, e só depois a composta) e conte as linhas V."
+      ],
+      "flashcards": [
+        {
+          "frente": "Condicional falso",
+          "verso": "Só quando p é V e q é F."
+        },
+        {
+          "frente": "De Morgan",
+          "verso": "não(p ou q) = não p e não q. não(p e q) = não p ou não q."
+        },
+        {
+          "frente": "Tautologia",
+          "verso": "Proposição verdadeira em todas as linhas, como p ou não p."
+        }
+      ],
+      "questoes": [
+        {
+          "id": "rr-l2-q1",
+          "enunciado": "Em quantas das quatro combinações de valores de p e q a proposição 'p ou não q' é verdadeira?",
+          "alternativas": [
+            "4.",
+            "1.",
+            "0.",
+            "2.",
+            "3."
+          ],
+          "correta": 4,
+          "explicacao": "Só é falsa com p falsa e q verdadeira. Nas outras três linhas é verdadeira.",
+          "fonte": "Tabela-verdade"
+        },
+        {
+          "id": "rr-l2-q2",
+          "enunciado": "A proposição 'Se a verba foi liberada, então o projeto começou' é falsa. Logo,",
+          "alternativas": [
+            "a verba foi liberada e o projeto começou.",
+            "a verba foi liberada e o projeto não começou.",
+            "a verba não foi liberada e o projeto não começou.",
+            "a verba não foi liberada e o projeto começou.",
+            "nada se pode concluir sobre a liberação da verba."
+          ],
+          "correta": 1,
+          "explicacao": "O condicional só é falso com antecedente verdadeiro e consequente falso.",
+          "fonte": "Condicional"
+        },
+        {
+          "id": "rr-l2-q3",
+          "enunciado": "Sabendo que p é falsa e q é verdadeira, a única proposição verdadeira entre as seguintes é:",
+          "alternativas": [
+            "p se e somente se q.",
+            "se q então p.",
+            "p ou não q.",
+            "não p e q.",
+            "p e q."
+          ],
+          "correta": 3,
+          "explicacao": "Com p falsa e q verdadeira, 'não p e q' é verdadeira. As demais resultam em falso.",
+          "fonte": "Tabela-verdade"
+        },
+        {
+          "id": "rr-l2-q4",
+          "enunciado": "Na tabela-verdade de 'p e (q ou r)', com oito linhas, a proposição é verdadeira em quantas linhas?",
+          "alternativas": [
+            "2.",
+            "4.",
+            "3.",
+            "5.",
+            "1."
+          ],
+          "correta": 2,
+          "explicacao": "É preciso p verdadeira e q ou r verdadeira. Com p verdadeira há três combinações de q e r com pelo menos uma verdadeira.",
+          "fonte": "Tabela-verdade"
+        },
+        {
+          "id": "rr-l2-q5",
+          "enunciado": "Entre as proposições a seguir, a que é uma tautologia é:",
+          "alternativas": [
+            "p ou não p.",
+            "p e não p.",
+            "p se e somente se não p.",
+            "se p então não p.",
+            "não p e p."
+          ],
+          "correta": 0,
+          "explicacao": "'p ou não p' é verdadeira em qualquer linha. 'Se p então não p' é falsa quando p é verdadeira.",
+          "fonte": "Tautologias e contradições"
+        },
+        {
+          "id": "rr-l2-q6",
+          "enunciado": "Uma equivalência da frase 'Não é verdade que o processo foi aprovado ou foi arquivado' é:",
+          "alternativas": [
+            "O processo foi aprovado e não foi arquivado.",
+            "O processo não foi aprovado e foi arquivado.",
+            "O processo não foi aprovado ou não foi arquivado.",
+            "Se o processo foi aprovado, então não foi arquivado.",
+            "O processo não foi aprovado e não foi arquivado."
+          ],
+          "correta": 4,
+          "explicacao": "De Morgan: a negação de uma disjunção é a conjunção das negações.",
+          "fonte": "Leis de De Morgan"
+        }
+      ]
+    },
+    {
+      "id": "rr-l3",
+      "titulo": "Contagem, áreas, conjuntos e matrizes",
+      "minutos": 9,
+      "resumo": [
+        "Piso com placas: converta tudo para a mesma unidade e divida cada lado. Um lado de 8,4 m com placas de 30 cm dá 840 ÷ 30 = 28 placas. Dividir áreas só funciona com a área de uma placa (0,09 m²).",
+        "Conjuntos: união = A + B menos a interseção. Quem não está em nenhum conjunto = total menos a união. 'Apenas A' = A menos a interseção.",
+        "Retângulo: perímetro = 2 vezes (comprimento + largura). Área = comprimento vezes largura.",
+        "Matrizes: no produto AB, o elemento da linha i e coluna j é a soma dos produtos da linha i de A pela coluna j de B. A ordem importa: AB e BA costumam diferir.",
+        "Porcentagens sucessivas: calcule a parte sobre o que restou, não sobre o total.",
+        "Monte o problema por etapas, dê nome ao que se busca e confira o resultado voltando ao enunciado."
+      ],
+      "flashcards": [
+        {
+          "frente": "Não está em nenhum conjunto",
+          "verso": "Total menos (A + B menos interseção)."
+        },
+        {
+          "frente": "Piso com placas",
+          "verso": "Divida cada lado pelo lado da placa e multiplique os resultados."
+        },
+        {
+          "frente": "Produto de matrizes",
+          "verso": "Linha de A vezes coluna de B, somando os produtos."
+        }
+      ],
+      "questoes": [
+        {
+          "id": "rr-l3-q1",
+          "enunciado": "O piso retangular de um auditório, com 8,4 m de comprimento e 5,1 m de largura, será coberto com placas quadradas de 30 cm de lado, sem cortes. O número de placas necessárias é",
+          "alternativas": [
+            "143.",
+            "476.",
+            "28.",
+            "1.428.",
+            "4.760."
+          ],
+          "correta": 1,
+          "explicacao": "840 cm ÷ 30 = 28 placas no comprimento e 510 cm ÷ 30 = 17 na largura. 28 vezes 17 = 476. Dividir a área em m² por 0,3 é erro de unidade.",
+          "fonte": "Problemas geométricos"
+        },
+        {
+          "id": "rr-l3-q2",
+          "enunciado": "Em um grupo de 120 pessoas, 70 leem o jornal A, 55 leem o jornal B e 20 leem os dois. O número de pessoas que não leem nenhum dos dois é",
+          "alternativas": [
+            "5.",
+            "45.",
+            "20.",
+            "15.",
+            "35."
+          ],
+          "correta": 3,
+          "explicacao": "A união é 70 + 55 menos 20 = 105. Os que não leem nenhum são 120 menos 105 = 15.",
+          "fonte": "Conjuntos e diagramas"
+        },
+        {
+          "id": "rr-l3-q3",
+          "enunciado": "No mesmo grupo de 120 pessoas, quantas leem exatamente um dos dois jornais?",
+          "alternativas": [
+            "105.",
+            "125.",
+            "85.",
+            "65.",
+            "50."
+          ],
+          "correta": 2,
+          "explicacao": "Só A: 70 menos 20 = 50. Só B: 55 menos 20 = 35. Juntos: 85.",
+          "fonte": "Conjuntos e diagramas"
+        },
+        {
+          "id": "rr-l3-q4",
+          "enunciado": "Sejam as matrizes A = [[1, 2], [3, 4]] e B = [[0, 1], [1, 0]]. O elemento da segunda linha e segunda coluna da matriz AB é",
+          "alternativas": [
+            "3.",
+            "2.",
+            "0.",
+            "1.",
+            "4."
+          ],
+          "correta": 0,
+          "explicacao": "Linha 2 de A é (3, 4) e coluna 2 de B é (1, 0). Produto: 3 vezes 1 mais 4 vezes 0 = 3.",
+          "fonte": "Matrizes"
+        },
+        {
+          "id": "rr-l3-q5",
+          "enunciado": "Um terreno retangular tem 38 m de perímetro, e o comprimento excede a largura em 3 m. A área do terreno é",
+          "alternativas": [
+            "96 m².",
+            "80 m².",
+            "64 m².",
+            "104 m².",
+            "88 m²."
+          ],
+          "correta": 4,
+          "explicacao": "Com largura x e comprimento x + 3, 2(2x + 3) = 38 e x = 8. Os lados são 8 m e 11 m, e a área é 88 m².",
+          "fonte": "Problemas geométricos"
+        },
+        {
+          "id": "rr-l3-q6",
+          "enunciado": "Um edital oferece 150 vagas. Três quintos são de ampla concorrência e, das vagas restantes, 20% são reservadas a pessoas com deficiência. O número de vagas reservadas a pessoas com deficiência é",
+          "alternativas": [
+            "30.",
+            "12.",
+            "24.",
+            "9.",
+            "18."
+          ],
+          "correta": 1,
+          "explicacao": "Ampla concorrência: 90. Restam 60 vagas, e 20% de 60 são 12.",
+          "fonte": "Problemas aritméticos"
+        }
+      ]
+    }
+  ]
+}
