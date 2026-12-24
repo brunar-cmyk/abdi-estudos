@@ -9,6 +9,15 @@ export function RegrasEdital() {
       </p>
 
       <details className="semana">
+        <summary>Reaplicação em 21/02/2027</summary>
+        <ul className="lista">
+          <li>Domingo, das 13h30 às 17h, on-line. A prova de 20/12/2026 foi desconsiderada.</li>
+          <li>Convocados: quem fez o check-in na plataforma até 18/12 às 18h.</li>
+          <li>O edital de convocação ainda vai sair e pode mudar orientações e cronograma.</li>
+        </ul>
+      </details>
+
+      <details className="semana">
         <summary>Aprovação na prova</summary>
         <ul className="lista">
           <li>Mínimo de 12,5 dos 25 pontos, sem zerar nenhuma área (item 9.5).</li>
@@ -40,7 +49,7 @@ export function RegrasEdital() {
       <details className="semana">
         <summary>Currículo, títulos e experiência</summary>
         <ul className="lista">
-          <li>Envio pelo site da FGV, de 03/12 às 16h até 22/12/2026 às 16h.</li>
+          <li>Envio pelo site da FGV, prazo prorrogado até 05/01/2027 às 16h.</li>
           <li>Currículo no modelo do Anexo IV: quem não envia é eliminado (item 12.3.1).</li>
           <li>Títulos: PDF, JPG ou JPEG de até 5 MB, frente e verso, até 5 arquivos por alínea. Sem acréscimos depois da entrega.</li>
           <li>Certificação profissional: 0,5 cada, até 2 pontos. Precisa ser obtida por exame ou avaliação, estar válida no envio e ter relação com o perfil. Certificado de curso ou evento não vale (item 11.13).</li>

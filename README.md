@@ -61,7 +61,7 @@ Tudo fica em `content/`:
 | --- | --- |
 | `syllabus.json` | 52 tópicos do Anexo II do edital, com texto literal, bloco e peso |
 | `dates.json` | datas e prazos do processo |
-| `schedule.json` | trilha por semana (Semana 1 como revisão) |
+| `schedule.json` | trilha por semana até a reaplicação em 21/02/2027 |
 | `units/*.json` | uma unidade por arquivo, com lições, flashcards, questões e pacote de números (29 unidades, 90 lições, 430 questões) |
 | `sources.json` | fontes consultadas, com data e versão |
 | `pendencias.md` | o que não foi confirmado e não entrou no app |

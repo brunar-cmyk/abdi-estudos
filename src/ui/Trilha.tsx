@@ -15,11 +15,15 @@ export function Trilha({ onAbrirLicao, onIrPara }: { onAbrirLicao: (id: string) 
   const semanaAtual = semanaDe(hoje)
   const diasProva = Math.max(0, diffDias(hoje, PROVA_ISO.slice(0, 10)))
 
+  // lição feita em um ciclo anterior volta como pendente na semana em que reaparece
+  const feitaDesde = (id: string, inicio: string) => (p.licoes[id]?.data ?? '') >= inicio
+  const feitaNaSemana = (id: string) => feitaDesde(id, semanaAtual?.inicio ?? '')
+
   const primeiraPendente = (ids: string[]) =>
     ids
       .map(unidadePorId)
       .flatMap((u) => (u ? u.licoes.map((l) => ({ u, l })) : []))
-      .find(({ l }) => !(l.id in p.licoes))
+      .find(({ l }) => !feitaNaSemana(l.id))
   const proximaLicao = primeiraPendente(semanaAtual?.unidades ?? [])
   const proximaGeral = primeiraPendente(semanaAtual?.gerais ?? [])
 
@@ -31,7 +35,7 @@ export function Trilha({ onAbrirLicao, onIrPara }: { onAbrirLicao: (id: string) 
   return (
     <section>
       <div className="contagem">
-        <strong>{diasProva}</strong> dias para a prova, 20/12/2026, 13h30 às 17h (horário de Brasília)
+        <strong>{diasProva}</strong> dias para a prova, 21/02/2027, 13h30 às 17h (horário de Brasília)
       </div>
 
       {semanaAtual && (
@@ -104,7 +108,7 @@ export function Trilha({ onAbrirLicao, onIrPara }: { onAbrirLicao: (id: string) 
                       const feita = p.licoes[l.id]
                       return (
                         <li key={l.id}>
-                          <button type="button" className={feita ? 'feita' : ''} onClick={() => onAbrirLicao(l.id)}>
+                          <button type="button" className={feitaDesde(l.id, s.inicio) ? 'feita' : ''} onClick={() => onAbrirLicao(l.id)}>
                             <span>{l.titulo}</span>
                             <span className="muted">{feita ? `${feita.acertos}/${feita.total}` : `${l.minutos} min`}</span>
                           </button>

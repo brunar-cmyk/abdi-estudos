@@ -18,7 +18,7 @@ export const eventos = datesJson.eventos as Array<{
   fim?: string
 }>
 
-export const PROVA_ISO = '2026-12-20T13:30:00-03:00'
+export const PROVA_ISO = '2027-02-21T13:30:00-03:00'
 
 export function unidadePorId(id: string): Unidade | undefined {
   return unidades.find((u) => u.id === id)

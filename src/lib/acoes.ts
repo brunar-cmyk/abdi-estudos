@@ -13,7 +13,7 @@ export function concluirLicao(p: Progresso, id: string, acertos: number, total: 
   const repetida = id in p.licoes
   const xp = repetida ? 5 + 2 * acertos : XP_LICAO_BASE + XP_POR_ACERTO * acertos
   const anterior = p.licoes[id]
-  const melhor = anterior && anterior.acertos > acertos ? anterior : { data: hoje, acertos, total }
+  const melhor = anterior && anterior.acertos > acertos ? { ...anterior, data: hoje } : { data: hoje, acertos, total }
   return darXp({ ...p, licoes: { ...p.licoes, [id]: melhor } }, xp, hoje)
 }
 

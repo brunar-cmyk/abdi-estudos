@@ -1,6 +1,6 @@
 {
-  "fonte": "Edital 01/2026 ABDI/FGV, publicado em 20/10/2026, com a 1ª (09/11) e a 2ª (23/11) retificações. Horário de Brasília/DF (item 2.5).",
-  "consulta": "2026-11-27",
+  "fonte": "Edital 01/2026 ABDI/FGV, publicado em 20/10/2026, com a 1ª (09/11) e a 2ª (23/11) retificações. Horário de Brasília/DF (item 2.5). Reaplicação da prova: comunicados oficiais da ABDI/FGV de 21/12/2026 e o que marcou a nova data.",
+  "consulta": "2026-12-24",
   "eventos": [
     {
       "id": "publicacao",
@@ -79,79 +79,21 @@
       "item_edital": "10.3.1"
     },
     {
-      "id": "link_prova",
-      "data": "2026-12-17",
-      "texto": "Link exclusivo da prova disponível até 3 dias antes (prazo máximo)",
-      "item_edital": "10.2.1"
-    },
-    {
       "id": "prova",
-      "inicio": "2026-12-20T13:30",
-      "fim": "2026-12-20T17:00",
-      "texto": "Prova Objetiva online, em ambiente reservado, em computador com Windows 10 ou macOS 14 (ou superiores). Queda de internet elimina. Link abre 30 min antes; acessar com pelo menos 5 min de antecedência; permanecer pelo menos 2h.",
-      "item_edital": "10.1, 10.2.2, 10.3.1.1, 10.3.4 e 10.11"
-    },
-    {
-      "id": "gabarito_prelim",
-      "texto": "Gabarito preliminar da prova objetiva",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "data": "2026-12-21"
+      "inicio": "2027-02-21T13:30",
+      "fim": "2027-02-21T17:00",
+      "texto": "Reaplicação da Prova Objetiva on-line (domingo). A prova de 20/12/2026 foi desconsiderada.",
+      "item_edital": "Comunicado oficial de reaplicação; regras no edital de convocação, ainda não publicado"
     },
     {
       "id": "envio_titulos_curriculo",
       "inicio": "2026-12-03T16:00",
-      "fim": "2026-12-22T16:00",
-      "texto": "Envio de títulos, comprovantes de experiência e currículo padrão (Anexo IV). Termina depois da prova.",
-      "item_edital": "11.3 e 12.3"
-    },
-    {
-      "id": "gabarito_recurso",
-      "texto": "Recursos contra o gabarito preliminar e contra a aplicação da prova",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "inicio": "2026-12-22",
-      "fim": "2026-12-23"
-    },
-    {
-      "id": "gabarito_definitivo",
-      "texto": "Respostas aos recursos, gabarito definitivo e resultado preliminar da prova objetiva",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "data": "2027-01-29"
-    },
-    {
-      "id": "resultado_recurso",
-      "texto": "Recursos contra o resultado preliminar da prova objetiva",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "inicio": "2027-02-01",
-      "fim": "2027-02-03"
-    },
-    {
-      "id": "resultado_definitivo",
-      "texto": "Resultado definitivo da prova objetiva",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "data": "2027-02-23"
-    },
-    {
-      "id": "titulos_prelim",
-      "texto": "Resultado preliminar da avaliação de títulos",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "data": "2027-03-04"
-    },
-    {
-      "id": "entrevistas",
-      "texto": "Entrevistas individuais por competências",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "inicio": "2027-04-08",
-      "fim": "2027-04-14"
-    },
-    {
-      "id": "resultado_final",
-      "texto": "Resultado final do processo seletivo",
-      "item_edital": "Cronograma previsto da FGV (cronograma_pss_abdi_publicacao_0.pdf)",
-      "data": "2027-05-06"
+      "fim": "2027-01-05T16:00",
+      "texto": "Prazo prorrogado: envio de currículo, títulos e comprovantes de experiência",
+      "item_edital": "Comunicado oficial de reaplicação"
     }
   ],
   "observacoes": [
-    "A data do link da prova (17/12) é o limite máximo previsto no item 10.2.1 do edital; pode ser publicado antes.",
-    "As datas de gabarito, recursos e resultados vêm do Cronograma previsto da FGV (lido em 28/10/2026). A própria FGV avisa que podem ser atualizadas na página do processo seletivo."
+    "Com a reaplicação, as datas de gabarito, recursos, resultados e entrevistas do cronograma anterior deixaram de valer. A FGV vai publicar cronograma atualizado com o edital de convocação."
   ]
 }
